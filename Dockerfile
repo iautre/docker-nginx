@@ -1,10 +1,10 @@
-ARG ALPINE_VERSION=3.24.3
-ARG NGINX_VERSION=1.31.9
-ARG OPENSSL_VERSION=4.0.3
+ARG ALPINE_VERSION=3.25.0
+ARG NGINX_VERSION=1.31.10
+ARG OPENSSL_VERSION=4.1.1
 # ngx_brotli has no release tag after v1.0.0rc (2019), so pin the commit.
 ARG NGX_BROTLI_COMMIT=53e0fb55f250f48fe80c0ddbf6c0f7103cdbaae1
-ARG NGINX_SHA256=a11c5eeee2e257f4478f0e649f84b0040787d277d2d3e5233952aa6b6dcb80ad
-ARG OPENSSL_SHA256=325b5c806167c13b40b1ffeadfe0248197c00eccc4cf123ec1e28d2d2fd216d9
+ARG NGINX_SHA256=a9b690957fca84abdae8a9b52d66b1bb459282d7f01fe4b94b498ed8e977bdb3
+ARG OPENSSL_SHA256=cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62
 # sha256 of the GitHub archive tarball above. GitHub may re-pack archives, so if
 # this check starts failing, re-download the same commit and update the value.
 ARG NGX_BROTLI_SHA256=27a4352dae4ba4922f9f013f3f0d02359aceeef2701872efa42849c3ba05457a
